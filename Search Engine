@@ -1,0 +1,713 @@
+berita = [
+  {
+    "judul": "Model Bahasa Besar Semakin Banyak Dipakai di Layanan Pelanggan",
+    "ringkasan": "Perkembangan kecerdasan buatan (AI) membawa perubahan dalam pelayanan pelanggan di berbagai perusahaan. Salah satu teknologi yang mulai banyak digunakan adalah model bahasa besar atau Large Language Model (LLM). Teknologi ini memungkinkan sistem memahami pertanyaan pelanggan dan memberikan jawaban secara lebih alami.\nMelalui penerapan tersebut, pelanggan dapat memperoleh informasi tanpa harus selalu menunggu bantuan petugas. Sistem juga dapat membantu menjawab pertanyaan mengenai produk, transaksi, hingga keluhan sederhana. Meskipun demikian, perusahaan tetap perlu menyediakan petugas manusia untuk menangani persoalan yang lebih rumit agar kualitas pelayanan tetap terjaga."
+  },
+  {
+    "judul": "Kecerdasan Buatan Membantu Dokter Mendeteksi Penyakit Lebih Cepat",
+    "ringkasan": "Pemanfaatan kecerdasan buatan dalam bidang kesehatan semakin berkembang, terutama untuk membantu proses pemeriksaan dan diagnosis penyakit. Teknologi AI dapat menganalisis gambar medis, seperti hasil rontgen, CT scan, dan MRI, untuk menemukan pola yang mungkin sulit dikenali secara langsung.\nDengan bantuan sistem tersebut, dokter dapat memperoleh informasi tambahan dalam menentukan langkah pemeriksaan berikutnya. AI juga berpotensi membantu mendeteksi tanda awal penyakit sehingga penanganan dapat dilakukan lebih cepat. Namun, hasil analisis teknologi ini tetap harus diperiksa dan dipertimbangkan oleh tenaga medis sebelum keputusan pengobatan diberikan."
+  },
+  {
+    "judul": "Perusahaan Rintisan Indonesia Mengembangkan Chatbot Berbahasa Daerah",
+    "ringkasan": "Perkembangan teknologi digital mendorong perusahaan rintisan di Indonesia untuk menghadirkan layanan yang lebih dekat dengan masyarakat. Salah satu inovasi yang mulai mendapat perhatian adalah pengembangan chatbot yang mampu berkomunikasi menggunakan bahasa daerah.\nTeknologi ini diharapkan dapat membantu masyarakat yang lebih terbiasa menggunakan bahasa lokal ketika mengakses layanan digital. Selain mempermudah komunikasi, pengembangan tersebut juga berpotensi mendukung pelestarian bahasa daerah agar tetap digunakan oleh generasi muda. Tantangan utamanya adalah keterbatasan data bahasa daerah yang dapat digunakan untuk melatih sistem kecerdasan buatan."
+  },
+  {
+    "judul": "Pemerintah Menyiapkan Regulasi Etika Kecerdasan Buatan",
+    "ringkasan": "Pesatnya perkembangan kecerdasan buatan membuat persoalan etika dan keamanan teknologi semakin penting untuk diperhatikan. Pemerintah perlu memastikan bahwa penggunaan AI tidak merugikan masyarakat, terutama dalam hal perlindungan data pribadi, penyebaran informasi palsu, dan diskriminasi algoritma.\nRegulasi mengenai etika AI diharapkan dapat menjadi pedoman bagi perusahaan, pengembang, lembaga pendidikan, serta masyarakat. Aturan tersebut juga perlu mengatur tanggung jawab pihak yang menggunakan teknologi kecerdasan buatan. Dengan adanya pedoman yang jelas, inovasi digital diharapkan tetap berkembang tanpa mengabaikan hak dan keselamatan pengguna."
+  },
+  {
+    "judul": "Chip Generasi Baru Meningkatkan Performa Komputasi AI",
+    "ringkasan": "Kebutuhan terhadap teknologi kecerdasan buatan mendorong industri semikonduktor mengembangkan chip dengan kemampuan komputasi yang semakin tinggi. Chip generasi baru dirancang untuk memproses data dalam jumlah besar dengan lebih cepat dan efisien.\nPeningkatan kemampuan perangkat keras tersebut sangat diperlukan untuk menjalankan model AI yang memiliki jutaan hingga miliaran parameter. Selain mempercepat proses komputasi, pengembangan chip juga berfokus pada pengurangan konsumsi energi dan panas yang dihasilkan perangkat. Inovasi ini menjadi salah satu faktor penting dalam mendukung perkembangan pusat data, komputer, dan perangkat pintar."
+  },
+  {
+    "judul": "Serangan Siber Ransomware Menyasar Rumah Sakit dan Perbankan",
+    "ringkasan": "Ancaman keamanan digital menjadi perhatian serius bagi berbagai sektor, termasuk rumah sakit dan lembaga perbankan. Salah satu serangan yang berbahaya adalah ransomware, yaitu perangkat lunak berbahaya yang dapat mengunci atau mengenkripsi data korban sehingga tidak dapat diakses secara normal.\nSerangan semacam ini berpotensi mengganggu pelayanan penting, mulai dari pengelolaan rekam medis hingga kegiatan transaksi keuangan. Pelaku biasanya meminta sejumlah uang sebagai syarat untuk memberikan akses kembali terhadap data yang telah dikunci. Untuk mengurangi risiko, organisasi perlu memperkuat sistem keamanan, melakukan pencadangan data secara rutin, dan memberikan pelatihan kepada pegawai mengenai ancaman siber."
+  },
+  {
+    "judul": "Keamanan Data Pribadi Menjadi Perhatian Pengguna Aplikasi Digital",
+    "ringkasan": "Meningkatnya penggunaan aplikasi digital membuat masyarakat semakin sering membagikan informasi pribadi melalui internet. Data seperti nama, nomor telepon, alamat, lokasi, hingga informasi keuangan dapat tersimpan dalam berbagai platform yang digunakan setiap hari.\nKondisi tersebut menimbulkan kekhawatiran mengenai kemungkinan penyalahgunaan data oleh pihak yang tidak bertanggung jawab. Pengguna diharapkan lebih teliti ketika memberikan izin akses aplikasi serta membaca kebijakan privasi sebelum menggunakan suatu layanan. Di sisi lain, penyedia aplikasi juga memiliki tanggung jawab untuk melindungi informasi pengguna melalui sistem keamanan yang memadai."
+  },
+  {
+    "judul": "Jaringan 5G Diperluas ke Kota-Kota Kecil di Indonesia",
+    "ringkasan": "Pengembangan jaringan telekomunikasi generasi kelima atau 5G menjadi salah satu langkah dalam meningkatkan kualitas konektivitas digital di Indonesia. Teknologi ini menawarkan kecepatan internet yang lebih tinggi dan waktu respons yang lebih rendah dibandingkan jaringan generasi sebelumnya.\nPerluasan jaringan ke kota-kota kecil diharapkan dapat membantu masyarakat memperoleh akses komunikasi yang lebih baik. Konektivitas tersebut juga berpotensi mendukung kegiatan pendidikan, perdagangan, pelayanan kesehatan, dan pengembangan usaha digital. Meski demikian, pembangunan infrastruktur masih membutuhkan investasi, ketersediaan perangkat yang kompatibel, serta pemerataan jaringan ke berbagai wilayah."
+  },
+  {
+    "judul": "Komputasi Awan Mempercepat Transformasi Digital Perusahaan",
+    "ringkasan": "Komputasi awan atau cloud computing menjadi salah satu teknologi yang banyak dimanfaatkan perusahaan untuk mendukung kegiatan operasional. Melalui layanan ini, perusahaan dapat menyimpan data, menjalankan aplikasi, dan mengelola sistem tanpa harus menyediakan seluruh infrastruktur komputer secara mandiri.\nPenggunaan komputasi awan memberikan fleksibilitas karena kapasitas penyimpanan dan pemrosesan dapat disesuaikan dengan kebutuhan. Karyawan juga dapat mengakses informasi pekerjaan dari berbagai lokasi selama memiliki koneksi internet dan izin yang sesuai. Namun, perusahaan tetap perlu memperhatikan keamanan data, pengaturan akses, serta ketergantungan terhadap penyedia layanan cloud."
+  },
+  {
+    "judul": "Mobil Listrik Otonom Diuji Coba di Jalan Raya Perkotaan",
+    "ringkasan": "Perkembangan industri otomotif mulai mengarah pada penggunaan kendaraan listrik yang dilengkapi teknologi berkendara otomatis. Mobil listrik otonom memanfaatkan kamera, sensor, radar, dan perangkat lunak untuk mengenali kondisi jalan serta menentukan tindakan selama perjalanan.\nPengujian di lingkungan perkotaan menjadi tahap penting untuk mengetahui kemampuan kendaraan menghadapi lalu lintas yang padat. Sistem harus mampu mengenali pejalan kaki, kendaraan lain, lampu lalu lintas, dan berbagai kondisi yang tidak terduga. Meski menawarkan potensi transportasi yang lebih modern, teknologi ini masih membutuhkan pengujian keselamatan dan regulasi yang ketat sebelum digunakan secara luas."
+  },
+  {
+    "judul": "Robot Industri Meningkatkan Produktivitas Pabrik Manufaktur",
+    "ringkasan": "Penggunaan robot dalam industri manufaktur semakin berkembang seiring meningkatnya kebutuhan terhadap proses produksi yang cepat dan konsisten. Robot industri dapat menjalankan berbagai pekerjaan, seperti mengangkat barang, merakit komponen, mengelas, hingga memeriksa kualitas produk.\nPenerapan teknologi otomatisasi memungkinkan perusahaan mengurangi pekerjaan yang berulang dan berisiko bagi keselamatan pekerja. Selain itu, mesin dapat bekerja dengan tingkat ketelitian yang stabil selama didukung perawatan yang tepat. Perubahan ini juga menuntut tenaga kerja untuk meningkatkan keterampilan agar mampu mengoperasikan dan memelihara peralatan otomatis."
+  },
+  {
+    "judul": "Deepfake Mengancam Kepercayaan Publik terhadap Video dan Audio",
+    "ringkasan": "Teknologi kecerdasan buatan generatif memungkinkan seseorang membuat video dan rekaman suara palsu yang tampak meyakinkan. Teknologi tersebut dikenal sebagai deepfake dan dapat digunakan untuk meniru wajah, ekspresi, maupun suara seseorang.\nKemampuan ini menimbulkan risiko ketika dimanfaatkan untuk menyebarkan informasi palsu, penipuan, atau merusak reputasi seseorang. Masyarakat perlu lebih berhati-hati ketika menerima rekaman yang beredar di media sosial, terutama apabila isinya berkaitan dengan isu penting. Pemeriksaan sumber informasi, perbandingan dengan media terpercaya, dan penggunaan teknologi pendeteksi dapat membantu mengurangi dampak penyebaran konten manipulatif."
+  },
+  {
+    "judul": "Pengembang Memanfaatkan AI Generatif untuk Menulis Kode Program",
+    "ringkasan": "Kecerdasan buatan generatif mulai menjadi alat bantu bagi pengembang perangkat lunak dalam proses pembuatan program. Teknologi ini dapat menghasilkan potongan kode, memberikan saran perbaikan, menjelaskan kesalahan, hingga membantu menyusun dokumentasi aplikasi.\nKeberadaan AI membuat sebagian pekerjaan pengembangan menjadi lebih praktis, khususnya untuk tugas yang bersifat berulang. Pengembang juga dapat memanfaatkannya sebagai sarana belajar bahasa pemrograman baru. Walaupun demikian, kode yang dihasilkan tetap harus diperiksa karena kemungkinan mengandung kesalahan logika, celah keamanan, atau penggunaan metode yang tidak sesuai kebutuhan."
+  },
+  {
+    "judul": "Universitas Membuka Program Studi Kecerdasan Buatan dan Sains Data",
+    "ringkasan": "Meningkatnya kebutuhan tenaga ahli teknologi mendorong perguruan tinggi untuk mengembangkan pendidikan di bidang kecerdasan buatan dan sains data. Program studi tersebut dirancang untuk membekali mahasiswa dengan kemampuan mengolah data, memahami algoritma, serta membangun sistem berbasis teknologi modern.\nMahasiswa akan mempelajari berbagai materi, seperti pemrograman, statistika, machine learning, pengolahan data, dan pemecahan masalah menggunakan teknologi. Kompetensi tersebut dibutuhkan dalam berbagai bidang, termasuk kesehatan, industri, pendidikan, dan keuangan. Kehadiran program studi ini diharapkan dapat membantu mempersiapkan sumber daya manusia yang mampu mengikuti perkembangan industri digital."
+  },
+  {
+    "judul": "Pusat Data Baru Dibangun untuk Mendukung Kebutuhan Komputasi Awan",
+    "ringkasan": "Meningkatnya aktivitas digital menyebabkan kebutuhan terhadap penyimpanan dan pemrosesan data terus bertambah. Kondisi tersebut mendorong pembangunan pusat data atau data center yang berfungsi menyimpan informasi serta menyediakan infrastruktur bagi berbagai layanan digital.\nFasilitas ini dilengkapi dengan server, sistem jaringan, pengatur suhu, dan sumber listrik cadangan agar operasional dapat berlangsung secara stabil. Keberadaan pusat data juga mendukung layanan komputasi awan, platform perdagangan elektronik, dan aplikasi berbasis kecerdasan buatan. Namun, pembangunan fasilitas tersebut perlu memperhatikan konsumsi energi, ketersediaan air untuk pendinginan, dan pengelolaan lingkungan."
+  },
+  {
+    "judul": "Startup Fintech Memakai Machine Learning untuk Menilai Risiko Kredit",
+    "ringkasan": "Perusahaan teknologi keuangan atau fintech mulai memanfaatkan machine learning untuk membantu proses penilaian kelayakan kredit. Sistem tersebut dapat mengolah berbagai informasi yang diizinkan untuk memperkirakan kemampuan calon peminjam dalam memenuhi kewajiban pembayaran.\nDengan bantuan analisis data, proses penilaian dapat dilakukan secara lebih cepat dibandingkan pemeriksaan manual sepenuhnya. Teknologi ini juga berpotensi membantu menjangkau masyarakat yang belum memiliki riwayat kredit konvensional. Namun, perusahaan harus memastikan bahwa data yang digunakan akurat, aman, dan tidak menimbulkan diskriminasi terhadap kelompok tertentu."
+  },
+  {
+    "judul": "Asisten Virtual Semakin Pintar Memahami Perintah Suara",
+    "ringkasan": "Asisten virtual terus mengalami perkembangan berkat peningkatan teknologi pengenalan suara dan pemrosesan bahasa alami. Perangkat tersebut kini dapat membantu pengguna menjalankan berbagai aktivitas melalui perintah lisan, seperti mencari informasi, mengatur pengingat, dan mengoperasikan perangkat rumah pintar.\nKemampuan memahami bahasa sehari-hari membuat interaksi antara manusia dan teknologi menjadi lebih mudah. Beberapa sistem juga mulai dikembangkan agar mampu memahami konteks percakapan, bukan hanya mengenali kata yang diucapkan. Meskipun demikian, kualitas pengenalan suara masih dapat dipengaruhi oleh kebisingan lingkungan, perbedaan aksen, dan kecepatan berbicara pengguna."
+  },
+  {
+    "judul": "Pembelajaran Mesin Digunakan untuk Memprediksi Kebutuhan Listrik",
+    "ringkasan": "Kebutuhan listrik dapat berubah mengikuti waktu, cuaca, aktivitas masyarakat, dan kondisi ekonomi. Untuk memperkirakan perubahan tersebut, pengelola sistem kelistrikan mulai memanfaatkan teknologi pembelajaran mesin atau machine learning.\nSistem dapat menganalisis data pemakaian listrik sebelumnya untuk memperkirakan jumlah energi yang diperlukan pada periode berikutnya. Hasil prediksi tersebut dapat membantu perencanaan distribusi listrik dan pengelolaan kapasitas pembangkit. Dengan perencanaan yang lebih baik, risiko kekurangan pasokan maupun pemborosan sumber daya diharapkan dapat dikurangi."
+  },
+  {
+    "judul": "Peretas Mengeksploitasi Celah Keamanan pada Aplikasi Mobile",
+    "ringkasan": "Aplikasi mobile telah menjadi bagian penting dalam kehidupan masyarakat, mulai dari komunikasi hingga transaksi keuangan. Namun, semakin banyaknya aplikasi yang digunakan juga membuka peluang munculnya ancaman keamanan apabila pengembang tidak melakukan pengujian secara menyeluruh.\nPeretas dapat memanfaatkan kelemahan sistem untuk mencuri informasi, mengambil alih akun, atau mengakses data tanpa izin. Pengguna disarankan mengunduh aplikasi dari sumber resmi dan memperbaruinya secara berkala. Sementara itu, pengembang perlu melakukan pemeriksaan keamanan, memperbaiki kerentanan, serta menerapkan perlindungan terhadap data yang disimpan maupun dikirimkan."
+  },
+  {
+    "judul": "Internet of Things Menghubungkan Perangkat Rumah Pintar",
+    "ringkasan": "Internet of Things (IoT) memungkinkan berbagai perangkat rumah tangga terhubung melalui jaringan internet. Teknologi ini dapat diterapkan pada lampu, kamera pengawas, pendingin ruangan, kunci pintu, hingga peralatan elektronik lainnya.\nMelalui aplikasi pada ponsel, pengguna dapat mengontrol sejumlah perangkat tanpa harus mengoperasikannya secara langsung. Sebagai contoh, lampu dapat diatur agar menyala pada waktu tertentu atau pendingin ruangan dapat dikendalikan dari jarak jauh. Kemudahan tersebut membuat konsep rumah pintar semakin menarik, tetapi pengguna tetap perlu memperhatikan keamanan jaringan agar perangkat tidak mudah diakses pihak asing."
+  },
+  {
+    "judul": "Pemerintah Mendorong Literasi Digital bagi Pelajar dan Guru",
+    "ringkasan": "Kemampuan menggunakan teknologi digital menjadi salah satu keterampilan penting dalam dunia pendidikan modern. Oleh karena itu, peningkatan literasi digital bagi pelajar dan guru perlu mendapatkan perhatian agar pemanfaatan internet dapat dilakukan secara bijak.\nLiterasi digital tidak hanya berkaitan dengan kemampuan mengoperasikan perangkat, tetapi juga mencakup kecakapan mencari informasi, memeriksa kebenaran berita, menjaga privasi, dan memahami etika berkomunikasi. Guru memiliki peran penting dalam membimbing siswa menggunakan teknologi untuk mendukung pembelajaran. Melalui pendidikan tersebut, generasi muda diharapkan lebih siap menghadapi tantangan di lingkungan digital."
+  },
+  {
+    "judul": "Platform E-Commerce Menerapkan Sistem Rekomendasi Berbasis AI",
+    "ringkasan": "Platform perdagangan elektronik semakin memanfaatkan kecerdasan buatan untuk memberikan pengalaman belanja yang lebih sesuai dengan kebutuhan pengguna. Salah satu penerapannya adalah sistem rekomendasi yang menampilkan produk berdasarkan riwayat pencarian, pembelian, dan minat konsumen.\nTeknologi tersebut membantu pelanggan menemukan barang yang relevan tanpa harus mencari satu per satu dari seluruh katalog. Bagi penjual, sistem rekomendasi juga berpotensi meningkatkan peluang produk untuk ditemukan calon pembeli. Namun, penggunaan data perilaku konsumen perlu dilakukan secara transparan agar tidak mengabaikan privasi dan kebebasan pengguna dalam memilih."
+  },
+  {
+    "judul": "Teknologi Blockchain Diuji untuk Pencatatan Dokumen Resmi",
+    "ringkasan": "Teknologi blockchain mulai dipelajari sebagai alternatif untuk meningkatkan keamanan dan transparansi pencatatan dokumen resmi. Sistem ini menyimpan catatan dalam rangkaian blok yang saling terhubung sehingga perubahan data dapat ditelusuri melalui mekanisme yang tersedia.\nPenerapannya berpotensi membantu pengelolaan dokumen, sertifikat, dan arsip digital agar lebih mudah diverifikasi. Setiap pencatatan dapat memiliki riwayat yang jelas sehingga mengurangi peluang perubahan tanpa diketahui. Meski demikian, penerapan blockchain tetap membutuhkan aturan hukum, perlindungan data, dan mekanisme pengelolaan identitas yang memadai."
+  },
+  {
+    "judul": "Prosesor Kuantum Memicu Perlombaan Komputasi Masa Depan",
+    "ringkasan": "Komputasi kuantum menjadi salah satu bidang penelitian yang menarik perhatian industri teknologi dunia. Berbeda dengan komputer klasik yang menggunakan bit bernilai nol atau satu, komputer kuantum memanfaatkan qubit yang dapat berada dalam keadaan kuantum tertentu.\nTeknologi ini berpotensi membantu menyelesaikan jenis permasalahan komputasi khusus yang sulit ditangani komputer konvensional. Berbagai penelitian terus dilakukan untuk meningkatkan kestabilan qubit dan mengurangi kesalahan perhitungan. Walaupun masih menghadapi tantangan teknis yang besar, perkembangan prosesor kuantum menunjukkan bahwa masa depan komputasi masih memiliki banyak kemungkinan."
+  },
+  {
+    "judul": "Perusahaan Teknologi Memangkas Biaya dengan Otomatisasi Proses Bisnis",
+    "ringkasan": "Persaingan industri mendorong perusahaan teknologi mencari cara untuk meningkatkan efisiensi operasional. Salah satu langkah yang dilakukan adalah menerapkan otomatisasi pada pekerjaan administratif dan proses bisnis yang berulang.\nMelalui sistem otomatis, sejumlah tugas seperti pengolahan data, pencatatan transaksi, dan penyusunan laporan dapat dikerjakan dengan lebih cepat. Perusahaan dapat mengalokasikan tenaga kerja untuk kegiatan yang membutuhkan kreativitas, analisis, dan pengambilan keputusan. Namun, penerapannya perlu direncanakan dengan baik agar perubahan sistem tidak mengganggu pekerjaan serta kesejahteraan karyawan."
+  },
+  {
+    "judul": "Pengenalan Wajah Menuai Pro dan Kontra soal Privasi",
+    "ringkasan": "Teknologi pengenalan wajah semakin banyak digunakan untuk berbagai keperluan, mulai dari membuka kunci ponsel hingga sistem pengawasan keamanan. Teknologi tersebut bekerja dengan menganalisis karakteristik wajah seseorang untuk mencocokkannya dengan data yang tersimpan.\nMeskipun menawarkan kemudahan, penggunaan teknologi ini menimbulkan perdebatan mengenai hak privasi masyarakat. Pengumpulan dan penyimpanan data biometrik berisiko menimbulkan masalah apabila dilakukan tanpa persetujuan atau perlindungan yang memadai. Karena itu, penggunaan pengenalan wajah perlu disertai aturan yang jelas mengenai tujuan, batasan, dan keamanan pengelolaan data."
+  },
+  {
+    "judul": "Model AI Dilatih Menggunakan Data Berbahasa Indonesia",
+    "ringkasan": "Pengembangan kecerdasan buatan yang mampu memahami bahasa Indonesia menjadi perhatian dalam industri teknologi nasional. Salah satu langkah pentingnya adalah melatih model AI menggunakan kumpulan data yang berisi teks berbahasa Indonesia dari berbagai konteks.\nData tersebut membantu sistem mempelajari kosakata, susunan kalimat, makna kata, serta cara masyarakat berkomunikasi. Pengembangan juga perlu memperhatikan keberagaman bahasa informal, istilah lokal, dan variasi bahasa daerah. Dengan kemampuan bahasa yang semakin baik, teknologi AI diharapkan dapat dimanfaatkan secara lebih luas oleh masyarakat Indonesia."
+  },
+  {
+    "judul": "Sistem Peringatan Dini Bencana Memakai Sensor dan Kecerdasan Buatan",
+    "ringkasan": "Pemanfaatan teknologi digital mulai dikembangkan untuk mendukung upaya pengurangan risiko bencana. Sistem peringatan dini dapat menggabungkan data dari sensor, perangkat pemantau cuaca, dan teknologi kecerdasan buatan untuk mengenali perubahan kondisi lingkungan.\nInformasi yang diperoleh kemudian dianalisis untuk membantu memperkirakan potensi bahaya, seperti banjir, tanah longsor, atau aktivitas gempa. Hasil pemantauan dapat digunakan sebagai bahan pertimbangan dalam menyampaikan peringatan kepada masyarakat. Meski teknologi mampu membantu mempercepat analisis, kesiapan petugas, kualitas sensor, dan pemahaman masyarakat tetap menjadi bagian penting dari sistem mitigasi bencana."
+  },
+  {
+    "judul": "Pengembangan Aplikasi Mobile Tumbuh Seiring Meningkatnya Pengguna Ponsel Pintar",
+    "ringkasan": "Ponsel pintar telah mengubah cara masyarakat berkomunikasi, belajar, bekerja, dan memperoleh hiburan. Perubahan perilaku tersebut membuka peluang bagi pengembang untuk menciptakan berbagai aplikasi mobile sesuai kebutuhan pengguna.\nAplikasi kini tersedia dalam berbagai kategori, seperti pendidikan, kesehatan, keuangan, transportasi, dan perdagangan. Pengembang dituntut menghadirkan layanan yang mudah digunakan, memiliki fitur relevan, serta dapat berjalan dengan baik pada berbagai perangkat. Selain kualitas aplikasi, keamanan data dan kenyamanan pengguna juga menjadi faktor penting dalam persaingan industri digital."
+  },
+  {
+    "judul": "Pakar Mengingatkan Risiko Bias pada Algoritma Kecerdasan Buatan",
+    "ringkasan": "Penggunaan kecerdasan buatan dalam berbagai bidang memberikan manfaat, tetapi teknologi ini tidak sepenuhnya bebas dari kesalahan. Salah satu persoalan yang perlu diperhatikan adalah bias algoritma, yaitu kondisi ketika sistem menghasilkan keputusan yang cenderung tidak adil terhadap kelompok tertentu.\nBias dapat muncul karena data pelatihan tidak mewakili keberagaman masyarakat atau mengandung ketimpangan sejak awal. Dampaknya dapat terlihat dalam proses seleksi, penilaian kredit, maupun layanan publik yang menggunakan sistem otomatis. Untuk mengatasinya, pengembang perlu menguji sistem secara berkala, memperbaiki kualitas data, dan memastikan keputusan penting tetap dapat diawasi manusia."
+  },
+  {
+    "judul": "Perangkat Wearable Memantau Detak Jantung dan Kualitas Tidur",
+    "ringkasan": "Perangkat wearable seperti jam tangan pintar dan gelang kebugaran semakin dikenal sebagai alat pemantau aktivitas sehari-hari. Perangkat tersebut dilengkapi sensor yang dapat mengukur sejumlah indikator tubuh, termasuk detak jantung, jumlah langkah, dan pola tidur.\nInformasi yang dikumpulkan dapat membantu pengguna mengenali kebiasaan aktivitas serta memantau perubahan kondisi tubuh. Beberapa perangkat juga menyediakan ringkasan data yang dapat digunakan sebagai bahan evaluasi gaya hidup. Namun, hasil pengukuran dari perangkat konsumen tidak selalu setara dengan pemeriksaan medis sehingga pengguna tidak seharusnya menjadikannya satu-satunya dasar untuk menentukan kondisi kesehatan."
+  },
+  {
+    "judul": "Pelayanan Publik Digital Dipermudah Lewat Aplikasi Terpadu",
+    "ringkasan": "Digitalisasi pelayanan publik menjadi salah satu upaya untuk mempermudah masyarakat mengakses berbagai kebutuhan administrasi. Melalui aplikasi terpadu, sejumlah layanan dapat dihubungkan dalam satu sistem sehingga masyarakat tidak perlu membuka banyak platform yang berbeda.\nLayanan tersebut dapat mencakup pengurusan dokumen, penyampaian pengaduan, pemeriksaan informasi administrasi, dan pemantauan proses permohonan. Kemudahan ini diharapkan dapat meningkatkan efisiensi sekaligus mengurangi waktu tunggu masyarakat. Meski begitu, pemerintah perlu memastikan sistem mudah digunakan, aman, dan tetap menyediakan alternatif pelayanan bagi warga yang memiliki keterbatasan akses internet."
+  },
+  {
+    "judul": "Penelitian Baru Meningkatkan Akurasi Penerjemahan Mesin",
+    "ringkasan": "Teknologi penerjemahan mesin terus berkembang untuk membantu masyarakat memahami informasi dalam berbagai bahasa. Sistem penerjemah modern memanfaatkan kecerdasan buatan dan pemrosesan bahasa alami untuk mengenali hubungan antarkata serta konteks kalimat.\nPerkembangan tersebut memungkinkan hasil terjemahan menjadi lebih alami dibandingkan metode penerjemahan kata demi kata. Penelitian juga terus dilakukan agar sistem lebih baik dalam menerjemahkan istilah teknis, ungkapan sehari-hari, dan bahasa yang memiliki struktur berbeda. Walaupun demikian, hasil terjemahan tetap perlu diperiksa manusia, terutama untuk dokumen resmi dan teks yang membutuhkan ketepatan makna tinggi."
+  },
+  {
+    "judul": "Satelit Internet Membantu Konektivitas di Daerah Terpencil",
+    "ringkasan": "Keterbatasan infrastruktur telekomunikasi masih menjadi tantangan dalam menyediakan akses internet yang merata. Untuk membantu mengatasi persoalan tersebut, teknologi satelit internet dikembangkan sebagai alternatif konektivitas bagi wilayah yang sulit dijangkau jaringan kabel maupun menara telekomunikasi.\nLayanan internet berbasis satelit memungkinkan masyarakat mengakses informasi, mengikuti pembelajaran daring, dan menjalankan kegiatan ekonomi digital. Teknologi ini juga dapat mendukung komunikasi dalam keadaan darurat ketika jaringan darat mengalami gangguan. Namun, biaya perangkat, kondisi cuaca, dan ketersediaan layanan masih menjadi beberapa faktor yang perlu dipertimbangkan."
+  },
+  {
+    "judul": "Perusahaan Investasi Besar-Besaran pada Infrastruktur AI",
+    "ringkasan": "Perkembangan kecerdasan buatan mendorong perusahaan teknologi meningkatkan investasi pada infrastruktur pendukung. Investasi tersebut mencakup pembangunan pusat data, pengadaan chip khusus, peningkatan kapasitas jaringan, dan penyediaan sistem penyimpanan berukuran besar.\nLangkah tersebut dilakukan karena model AI modern membutuhkan sumber daya komputasi yang tinggi untuk pelatihan maupun penggunaannya. Infrastruktur yang memadai dapat membantu perusahaan mengembangkan layanan digital dengan lebih cepat. Di sisi lain, besarnya kebutuhan energi dan biaya operasional membuat perusahaan harus mempertimbangkan efisiensi serta dampak lingkungan dari pembangunan fasilitas tersebut."
+  },
+  {
+    "judul": "Kecerdasan Buatan Dimanfaatkan untuk Mendeteksi Penipuan Transaksi Online",
+    "ringkasan": "Meningkatnya transaksi digital memberikan kemudahan bagi masyarakat, tetapi juga membuka peluang terjadinya penipuan keuangan. Untuk menghadapi ancaman tersebut, lembaga keuangan dan penyedia layanan pembayaran dapat memanfaatkan kecerdasan buatan dalam mendeteksi aktivitas transaksi yang mencurigakan.\nSistem mampu menganalisis pola transaksi dan membandingkannya dengan kebiasaan penggunaan akun. Apabila ditemukan aktivitas yang tidak biasa, sistem dapat memberikan peringatan atau meminta verifikasi tambahan. Teknologi tersebut membantu memperkuat perlindungan, tetapi tetap membutuhkan pengawasan agar transaksi yang sebenarnya sah tidak keliru dianggap sebagai tindakan penipuan."
+  },
+  {
+    "judul": "Sistem Pencarian Berbasis AI Mengubah Cara Orang Mencari Informasi",
+    "ringkasan": "Perkembangan kecerdasan buatan mulai mengubah cara masyarakat menemukan informasi melalui internet. Sistem pencarian berbasis AI tidak hanya menampilkan daftar tautan, tetapi juga dapat membantu menyusun jawaban berdasarkan informasi yang ditemukan dari berbagai sumber.\nFitur tersebut memungkinkan pengguna memperoleh gambaran awal mengenai suatu topik dengan lebih praktis. Pengguna juga dapat mengajukan pertanyaan lanjutan untuk memperjelas informasi yang dibutuhkan. Namun, jawaban yang dihasilkan AI tidak selalu benar atau lengkap sehingga masyarakat tetap perlu memeriksa sumber asli dan membandingkan informasi dari beberapa referensi terpercaya."
+  },
+  {
+    "judul": "Pengembang Open Source Merilis Pustaka Pemrosesan Bahasa Alami",
+    "ringkasan": "Komunitas pengembang perangkat lunak terus berkontribusi dalam membangun teknologi yang dapat digunakan secara terbuka. Salah satu bentuk kontribusi tersebut adalah pengembangan pustaka pemrosesan bahasa alami atau Natural Language Processing (NLP).\nPustaka ini menyediakan berbagai fungsi untuk membantu komputer memahami dan mengolah bahasa manusia. Pengembang dapat memanfaatkannya dalam pembuatan chatbot, analisis sentimen, penerjemahan otomatis, hingga pengelompokan dokumen. Ketersediaan perangkat lunak open source juga membantu pelajar, peneliti, dan perusahaan mengembangkan proyek tanpa harus membangun seluruh sistem dari awal."
+  },
+  {
+    "judul": "Ahli Keamanan Siber Menyarankan Autentikasi Dua Faktor",
+    "ringkasan": "Keamanan akun digital menjadi hal penting di tengah meningkatnya aktivitas masyarakat melalui internet. Salah satu metode yang disarankan untuk memperkuat perlindungan akun adalah autentikasi dua faktor atau two-factor authentication (2FA).\nMetode ini menambahkan proses verifikasi selain kata sandi, misalnya melalui aplikasi autentikator, kunci keamanan, atau kode sekali pakai. Dengan lapisan perlindungan tambahan, pencurian kata sandi saja tidak selalu cukup bagi seseorang untuk mengakses akun korban. Pengguna tetap harus menjaga kerahasiaan kode verifikasi dan tidak membagikannya kepada pihak lain."
+  },
+  {
+    "judul": "Realitas Virtual dan Augmented Reality Masuk ke Dunia Pendidikan",
+    "ringkasan": "Teknologi realitas virtual (VR) dan augmented reality (AR) mulai dimanfaatkan untuk menghadirkan pengalaman belajar yang lebih interaktif. VR memungkinkan siswa memasuki lingkungan digital tiga dimensi, sedangkan AR menampilkan objek virtual yang dipadukan dengan lingkungan nyata.\nDalam pembelajaran, kedua teknologi tersebut dapat digunakan untuk mempelajari anatomi tubuh, mengenali objek sejarah, atau memahami konsep sains yang sulit dibayangkan. Pengalaman visual yang lebih menarik berpotensi membantu siswa memahami materi. Meski demikian, penerapannya perlu disesuaikan dengan kebutuhan pembelajaran, kemampuan perangkat sekolah, serta kesiapan tenaga pengajar."
+  },
+  {
+    "judul": "Drone Cerdas Dipakai untuk Memetakan Lahan Pertanian",
+    "ringkasan": "Teknologi drone mulai dimanfaatkan dalam kegiatan pertanian modern untuk membantu pengelolaan lahan secara lebih efisien. Perangkat ini dapat dilengkapi kamera dan sensor yang digunakan untuk mengambil gambar dari udara serta mengamati kondisi tanaman.\nData yang terkumpul kemudian diolah untuk membantu petani mengenali area yang membutuhkan perhatian khusus, seperti bagian lahan yang mengalami kekurangan air atau pertumbuhan tanaman yang tidak merata. Informasi tersebut dapat menjadi dasar dalam menentukan penggunaan pupuk dan pengairan. Dengan pemanfaatan yang tepat, teknologi drone berpotensi mendukung peningkatan produktivitas pertanian."
+  },
+  {
+    "judul": "Penggunaan AI di Sekolah Memunculkan Perdebatan soal Kejujuran Akademik",
+    "ringkasan": "Kemunculan aplikasi kecerdasan buatan generatif memberikan kemudahan bagi pelajar dalam mencari informasi, membuat rangkuman, dan menyusun tulisan. Namun, penggunaannya di lingkungan sekolah juga menimbulkan perdebatan mengenai kejujuran akademik.\nSebagian pihak menilai AI dapat membantu siswa memahami materi, sedangkan pihak lain khawatir teknologi tersebut digunakan untuk mengerjakan tugas tanpa proses belajar yang sebenarnya. Sekolah perlu memberikan aturan yang jelas mengenai batas penggunaan AI dalam kegiatan akademik. Siswa juga perlu dibimbing agar mampu menggunakan teknologi sebagai alat bantu, bukan menggantikan kemampuan berpikir dan kreativitas pribadi."
+  },
+  {
+    "judul": "Pasar Semikonduktor Global Diprediksi Terus Tumbuh",
+    "ringkasan": "Industri semikonduktor memiliki peran penting dalam mendukung perkembangan teknologi modern. Komponen ini digunakan dalam berbagai perangkat, mulai dari ponsel pintar, komputer, kendaraan listrik, hingga mesin industri.\nMeningkatnya kebutuhan terhadap kecerdasan buatan, pusat data, dan perangkat elektronik mendorong permintaan terhadap chip dengan kemampuan yang semakin tinggi. Kondisi tersebut membuat perusahaan semikonduktor terus melakukan penelitian dan pengembangan teknologi produksi. Selain persaingan inovasi, industri ini juga menghadapi tantangan berupa kebutuhan investasi besar, rantai pasok global, dan ketersediaan bahan baku."
+  },
+  {
+    "judul": "Kendaraan Listrik Memanfaatkan Perangkat Lunak untuk Manajemen Baterai",
+    "ringkasan": "Kendaraan listrik tidak hanya mengandalkan motor listrik dan baterai, tetapi juga dilengkapi perangkat lunak untuk mengatur kinerja sistem. Salah satu komponen pentingnya adalah Battery Management System (BMS) yang bertugas memantau kondisi baterai selama digunakan.\nSistem ini membantu mengawasi suhu, tegangan, arus, dan tingkat pengisian daya baterai. Informasi tersebut digunakan untuk menjaga agar baterai bekerja dalam kondisi yang aman dan efisien. Melalui pengelolaan yang tepat, risiko kerusakan akibat penggunaan yang tidak sesuai dapat dikurangi sekaligus membantu mempertahankan performa kendaraan."
+  },
+  {
+    "judul": "Teknologi Pengenalan Suara Membantu Penyandang Disabilitas",
+    "ringkasan": "Kemajuan teknologi pengenalan suara membuka kesempatan bagi penyandang disabilitas untuk menggunakan perangkat digital dengan lebih mudah. Sistem ini dapat mengubah ucapan menjadi teks atau menjalankan perintah tertentu tanpa memerlukan interaksi melalui layar sentuh.\nTeknologi tersebut dapat membantu pengguna yang mengalami keterbatasan gerak dalam mengoperasikan komputer dan ponsel. Fitur pengubah suara menjadi teks juga bermanfaat dalam kegiatan komunikasi dan pembelajaran. Pengembang masih perlu meningkatkan kemampuan sistem agar dapat mengenali variasi suara, aksen, dan cara berbicara yang berbeda sehingga teknologi dapat digunakan oleh lebih banyak orang."
+  },
+  {
+    "judul": "Perusahaan Telekomunikasi Menguji Jaringan 6G Generasi Mendatang",
+    "ringkasan": "Industri telekomunikasi mulai melakukan berbagai penelitian untuk mengembangkan jaringan seluler generasi keenam atau 6G. Teknologi ini diperkirakan akan menghadirkan kemampuan komunikasi yang lebih maju dengan kapasitas jaringan dan kecepatan transfer data yang ditargetkan melampaui generasi sebelumnya.\nPengembangannya diarahkan untuk mendukung kebutuhan masa depan, seperti komunikasi antarmesin, kendaraan otonom, dan lingkungan virtual yang semakin kompleks. Namun, teknologi 6G masih berada dalam tahap penelitian dan pengembangan sehingga penerapannya secara komersial memerlukan waktu. Selain inovasi perangkat, para peneliti juga perlu mempertimbangkan penggunaan frekuensi, kebutuhan infrastruktur, dan efisiensi energi."
+  },
+  {
+    "judul": "Penelitian Menunjukkan AI Generatif Mengubah Pekerjaan Kreatif",
+    "ringkasan": "Kehadiran AI generatif mulai memengaruhi industri kreatif, termasuk bidang penulisan, desain grafis, musik, dan produksi video. Teknologi tersebut memungkinkan pengguna menghasilkan berbagai bentuk konten berdasarkan instruksi atau perintah yang diberikan.\nBagi pekerja kreatif, AI dapat menjadi alat bantu untuk mencari ide, membuat rancangan awal, dan mempercepat pekerjaan tertentu. Namun, perkembangan ini juga menimbulkan pertanyaan mengenai hak cipta, keaslian karya, dan perubahan kebutuhan tenaga kerja. Oleh karena itu, kemampuan manusia dalam mengembangkan gagasan, menentukan arah kreatif, dan menilai kualitas hasil tetap memiliki peran penting."
+  },
+  {
+    "judul": "Aplikasi Layanan Kesehatan Digital Menyediakan Konsultasi Dokter Online",
+    "ringkasan": "Pemanfaatan teknologi digital dalam sektor kesehatan semakin memberikan alternatif bagi masyarakat untuk memperoleh layanan medis. Salah satunya melalui aplikasi kesehatan yang menyediakan fasilitas konsultasi dokter secara online menggunakan pesan, panggilan suara, atau video.\nMelalui layanan tersebut, pengguna dapat menyampaikan keluhan awal dan memperoleh informasi kesehatan tanpa harus langsung datang ke fasilitas kesehatan untuk setiap kebutuhan konsultasi. Aplikasi juga dapat membantu pengelolaan jadwal pemeriksaan dan informasi layanan medis. Meski menawarkan kemudahan, konsultasi jarak jauh memiliki keterbatasan karena beberapa kondisi tetap memerlukan pemeriksaan fisik secara langsung."
+  },
+  {
+    "judul": "Data Besar Membantu Pemerintah Merencanakan Transportasi Kota",
+    "ringkasan": "Pertumbuhan penduduk dan meningkatnya aktivitas perkotaan membuat pengelolaan transportasi menjadi tantangan bagi pemerintah. Untuk mendukung perencanaan, teknologi big data dapat dimanfaatkan dalam mengolah informasi mengenai pergerakan masyarakat, kepadatan lalu lintas, dan penggunaan angkutan umum.\nHasil analisis dapat membantu pemerintah memahami pola perjalanan serta menentukan lokasi yang membutuhkan perbaikan infrastruktur. Informasi tersebut juga dapat digunakan untuk mengevaluasi rute transportasi dan mengatur sistem lalu lintas agar lebih efisien. Namun, pengumpulan data pergerakan masyarakat harus dilakukan dengan memperhatikan perlindungan privasi dan keamanan informasi."
+  },
+  {
+    "judul": "Pelatihan Talenta Digital Digenjot untuk Menghadapi Kebutuhan Industri",
+    "ringkasan": "Perkembangan industri teknologi meningkatkan kebutuhan terhadap tenaga kerja yang memiliki keterampilan digital. Kemampuan seperti pemrograman, analisis data, keamanan siber, desain digital, dan kecerdasan buatan semakin dibutuhkan dalam berbagai sektor pekerjaan.\nUntuk menghadapi perubahan tersebut, pelatihan talenta digital menjadi langkah penting dalam mempersiapkan sumber daya manusia. Program pelatihan dapat diberikan melalui lembaga pendidikan, kursus, pelatihan industri, maupun pembelajaran mandiri secara daring. Dengan meningkatkan keterampilan dan pengalaman praktik, masyarakat diharapkan memiliki kesempatan lebih besar untuk memasuki dunia kerja serta mengikuti perkembangan teknologi yang terus berubah."
+  }
+]
+
+# 1. PREPROCESSING
+
+stopwords = [
+    "yang", "dan", "di", "ke", "dari", "untuk",
+    "pada", "dengan", "ini", "itu", "dalam",
+    "oleh", "agar", "akan", "atau", "sebagai"
+]
+
+def preprocess(teks):
+    huruf_besar = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    huruf_kecil = "abcdefghijklmnopqrstuvwxyz"
+    angka = "0123456789"
+
+    hasil = ""
+
+    for karakter in teks:
+        ditemukan = False
+        indeks = 0
+
+        for huruf in huruf_besar:
+            if karakter == huruf:
+                hasil += huruf_kecil[indeks]
+                ditemukan = True
+                break
+            indeks += 1
+
+        if ditemukan == False:
+            if karakter in huruf_kecil or karakter in angka:
+                hasil += karakter
+            else:
+                hasil += " "
+
+    # Langkah 2: tokenisasi manual (tanpa split)
+    tokens = []
+    kata = ""
+
+    for karakter in hasil:
+        if karakter != " ":
+            kata += karakter
+        else:
+            if kata != "":
+                tokens += [kata]
+                kata = ""
+
+    if kata != "":
+        tokens += [kata]
+
+    # Langkah 3: buang stopword
+    hasil_akhir = []
+
+    for kata in tokens:
+        ditemukan = False
+
+        for stopword in stopwords:
+            if kata == stopword:
+                ditemukan = True
+                break
+
+        if ditemukan == False:
+            hasil_akhir += [kata]
+
+    return hasil_akhir
+
+
+# 2. MEMBUAT CORPUS
+
+SUMBER_TEKS = "judul"   # ganti ke "judul_ringkasan" untuk skenario tambahan
+
+corpus = []
+
+for item in berita:
+    if SUMBER_TEKS == "judul_ringkasan":
+        corpus += [preprocess(item["judul"] + " " + item["ringkasan"])]
+    else:
+        corpus += [preprocess(item["judul"])]
+
+N = 0
+
+for dokumen in corpus:
+    N += 1
+
+
+# 3. INVERTED INDEX DAN DOCUMENT FREQUENCY
+
+inverted_index = {}
+df = {}
+
+nomor_dokumen = 0
+
+for dokumen in corpus:
+    nomor_dokumen += 1
+    kata_diproses = []
+
+    for kata in dokumen:
+        sudah_ada = False
+
+        for kata_lama in kata_diproses:
+            if kata == kata_lama:
+                sudah_ada = True
+                break
+
+        if sudah_ada == False:
+            kata_diproses += [kata]
+
+            tf = 0
+
+            for kata_lain in dokumen:
+                if kata == kata_lain:
+                    tf += 1
+
+            if kata not in inverted_index:
+                inverted_index[kata] = []
+
+            inverted_index[kata] += [{"doc_id": nomor_dokumen, "tf": tf}]
+
+            if kata not in df:
+                df[kata] = 0
+
+            df[kata] += 1
+
+
+# 4. FUNGSI LOGARITMA NATURAL (MANUAL)
+
+def log_manual(x):
+    if x <= 0:
+        return 0
+
+    if x == 1:
+        return 0
+
+    # Bagi x dengan 2 sampai nilainya < 2, hitung berapa kali (jumlah).
+    jumlah = 0
+    nilai = x
+
+    while nilai >= 2:
+        nilai = nilai / 2
+        jumlah += 1
+
+    # ln(nilai) = 2 * (z + z^3/3 + z^5/5 + ...), z = (nilai-1)/(nilai+1)
+    z = (nilai - 1) / (nilai + 1)
+    hasil = 0
+
+    for i in range(30):
+        pangkat = 2 * i + 1
+        hasil += (z ** pangkat) / pangkat
+
+    hasil = 2 * hasil
+
+    # ln(2) dengan deret yang sama (z = 1/3)
+    z2 = 1 / 3
+    log2 = 0
+
+    for i in range(30):
+        pangkat = 2 * i + 1
+        log2 += (z2 ** pangkat) / pangkat
+
+    log2 = 2 * log2
+
+    # ln(x) = ln(nilai) + jumlah * ln(2)
+    return hasil + jumlah * log2
+
+
+# 5. AKAR KUADRAT
+
+def akar_manual(x):
+    if x <= 0:
+        return 0
+
+    tebakan = x
+
+    for i in range(30):
+        tebakan = (tebakan + x / tebakan) / 2
+
+    return tebakan
+
+# 6. IDF DAN TF-IDF
+
+idf = {}
+
+for kata in inverted_index:
+    idf[kata] = log_manual(N / df[kata])
+
+tfidf = {}
+
+for kata in inverted_index:
+    tfidf[kata] = {}
+
+    for posting in inverted_index[kata]:
+        tfidf[kata][posting["doc_id"]] = posting["tf"] * idf[kata]
+
+
+
+# 7. NORMA DOKUMEN, PANJANG DOKUMEN, AVGDL
+
+norma_dokumen = {}
+
+for nomor in range(1, N + 1):
+    jumlah_kuadrat = 0
+
+    for kata in tfidf:
+        if nomor in tfidf[kata]:
+            jumlah_kuadrat += tfidf[kata][nomor] ** 2
+
+    norma_dokumen[nomor] = akar_manual(jumlah_kuadrat)
+
+total_panjang = 0
+panjang_dokumen = {}
+
+for nomor in range(1, N + 1):
+    panjang = 0
+
+    for kata in corpus[nomor - 1]:
+        panjang += 1
+
+    panjang_dokumen[nomor] = panjang
+    total_panjang += panjang
+
+avgdl = total_panjang / N
+
+
+# 8. GROUND TRUTH (DOKUMEN RELEVAN)
+
+
+data_relevansi = {
+    "kecerdasan buatan": [
+        1, 2, 4, 5, 13, 14, 27, 28,
+        30, 35, 36, 37, 42, 47
+    ],
+    "keamanan data pribadi": [4, 6, 7, 19, 26, 39],
+    "chatbot dan asisten virtual": [1, 3, 17],
+    "teknologi pendidikan digital": [14, 21, 40, 42, 50],
+    "chip dan semikonduktor": [5, 24, 43]
+}
+
+# 9. PENGURUTAN MANUAL (SELECTION SORT)
+
+def urutkan(skor):
+    ranking = []
+
+    for nomor in range(1, N + 1):
+        ranking += [nomor]
+
+    for i in range(N):
+        for j in range(i + 1, N):
+            a = ranking[i]
+            b = ranking[j]
+            selisih = skor[b] - skor[a]
+
+            lebih_baik = False
+            if selisih > 0.000000001:
+                lebih_baik = True
+            elif selisih >= -0.000000001 and b < a:
+                lebih_baik = True
+
+            if lebih_baik:
+                ranking[i] = b
+                ranking[j] = a
+
+    return ranking
+
+# 10. PENCARIAN: COSINE DAN BM25
+
+def cari(query):
+    query_tokens = preprocess(query)
+
+    query_tf = {}
+    for kata in query_tokens:
+        if kata not in query_tf:
+            query_tf[kata] = 0
+        query_tf[kata] += 1
+
+    # ---- Cosine Similarity (TF-IDF) ----
+    query_vector = {}
+    for kata in query_tf:
+        if kata in idf:
+            query_vector[kata] = query_tf[kata] * idf[kata]
+
+    query_norm = 0
+    for kata in query_vector:
+        query_norm += query_vector[kata] ** 2
+    query_norm = akar_manual(query_norm)
+
+    hasil_cosine = {}
+    for nomor in range(1, N + 1):
+        dot_product = 0
+
+        for kata in query_vector:
+            if nomor in tfidf[kata]:
+                dot_product += query_vector[kata] * tfidf[kata][nomor]
+
+        # Penanganan norma nol: skor 0 jika query atau dokumen bernorma 0
+        if query_norm != 0 and norma_dokumen[nomor] != 0:
+            hasil_cosine[nomor] = dot_product / (query_norm * norma_dokumen[nomor])
+        else:
+            hasil_cosine[nomor] = 0
+
+    # ---- BM25 (k1 = 1.5, b = 0.75) ----
+    k1 = 1.5
+    b = 0.75
+    hasil_bm25 = {}
+
+    for nomor in range(1, N + 1):
+        skor = 0
+
+        for kata in query_tf:
+            if kata in inverted_index:
+                tf = 0
+                for posting in inverted_index[kata]:
+                    if posting["doc_id"] == nomor:
+                        tf = posting["tf"]
+                        break
+
+                if tf > 0:
+                    df_kata = df[kata]
+                    idf_bm25 = log_manual(1 + (N - df_kata + 0.5) / (df_kata + 0.5))
+                    dl = panjang_dokumen[nomor]
+                    pembilang = tf * (k1 + 1)
+                    penyebut = tf + k1 * (1 - b + b * dl / avgdl)
+                    skor += idf_bm25 * pembilang / penyebut
+
+        hasil_bm25[nomor] = skor
+
+    ranking_cosine = urutkan(hasil_cosine)
+    ranking_bm25 = urutkan(hasil_bm25)
+
+    return query_tokens, hasil_cosine, hasil_bm25, ranking_cosine, ranking_bm25
+
+
+# 11. MENAMPILKAN HASIL TOP-3
+
+def tampilkan_hasil(query, query_tokens, hasil_cosine, hasil_bm25,
+                    ranking_cosine, ranking_bm25):
+    print("\n================================")
+    print("QUERY:", query)
+    print("TOKEN:", query_tokens)
+    print("================================")
+
+    if not query_tokens:
+        print("Query kosong atau hanya berisi stopword.")
+        return
+
+    ada_kecocokan = False
+    for nomor in range(1, N + 1):
+        if hasil_cosine[nomor] > 0 or hasil_bm25[nomor] > 0:
+            ada_kecocokan = True
+            break
+
+    if not ada_kecocokan:
+        print("Tidak ditemukan dokumen yang cocok dengan query.")
+        return
+
+    print("\nHASIL COSINE SIMILARITY")
+    for i in range(3):
+        nomor = ranking_cosine[i]
+        if hasil_cosine[nomor] > 0:
+            print("Peringkat ", i + 1, " | D", nomor, sep="", end="")
+            print(" | Skor:", hasil_cosine[nomor], "|", berita[nomor - 1]["judul"])
+
+    print("\nHASIL BM25")
+    for i in range(3):
+        nomor = ranking_bm25[i]
+        if hasil_bm25[nomor] > 0:
+            print("Peringkat ", i + 1, " | D", nomor, sep="", end="")
+            print(" | Skor:", hasil_bm25[nomor], "|", berita[nomor - 1]["judul"])
+
+
+# 12. FUNGSI EVALUASI (P@3, RR, nDCG@3)
+
+def evaluasi(ranking, skor, relevan):
+    jumlah_relevan = 0
+    dcg = 0
+    rr = 0
+
+    # Precision@3 dan DCG@3 (relevansi biner)
+    for i in range(3):
+        nomor = ranking[i]
+
+        if skor[nomor] > 0 and nomor in relevan:
+            jumlah_relevan += 1
+            dcg += 1 / (log_manual(i + 2) / log_manual(2))
+
+    precision = jumlah_relevan / 3
+
+    # Reciprocal Rank: posisi dokumen relevan pertama pada seluruh ranking
+    for i in range(N):
+        nomor = ranking[i]
+
+        if skor[nomor] <= 0:
+            break
+
+        if nomor in relevan:
+            rr = 1 / (i + 1)
+            break
+
+    # IDCG@3: semua dokumen relevan berada di posisi teratas
+    total_relevan = 0
+    for nomor in relevan:
+        total_relevan += 1
+
+    jumlah_ideal = 3
+    if total_relevan < 3:
+        jumlah_ideal = total_relevan
+
+    idcg = 0
+    for i in range(jumlah_ideal):
+        idcg += 1 / (log_manual(i + 2) / log_manual(2))
+
+    if idcg > 0:
+        ndcg = dcg / idcg
+    else:
+        ndcg = 0
+
+    return precision, rr, ndcg
+
+# 13. Inputan
+
+while True:
+    query = input("\nMasukkan kata kunci pencarian (ketik Enter untuk lanjut ke evaluasi): ")
+
+    if query == "" or query == "0":
+        break
+
+    query_tokens, hasil_cosine, hasil_bm25, ranking_cosine, ranking_bm25 = cari(query)
+    tampilkan_hasil(query, query_tokens, hasil_cosine, hasil_bm25,
+                    ranking_cosine, ranking_bm25)
+
+
+# 14. EVALUASI OTOMATIS SEMUA QUERY UJI
+
+print("==============================================")
+print("EVALUASI OTOMATIS QUERY UJI")
+print("==============================================")
+
+total_p_cosine = 0
+total_rr_cosine = 0
+total_ndcg_cosine = 0
+
+total_p_bm25 = 0
+total_rr_bm25 = 0
+total_ndcg_bm25 = 0
+
+jumlah_query = 0
+
+for query_tes in data_relevansi:
+    token_tes, skor_c, skor_b, rank_c, rank_b = cari(query_tes)
+    relevan = data_relevansi[query_tes]
+
+    p_c, rr_c, ndcg_c = evaluasi(rank_c, skor_c, relevan)
+    p_b, rr_b, ndcg_b = evaluasi(rank_b, skor_b, relevan)
+
+    total_p_cosine += p_c
+    total_rr_cosine += rr_c
+    total_ndcg_cosine += ndcg_c
+
+    total_p_bm25 += p_b
+    total_rr_bm25 += rr_b
+    total_ndcg_bm25 += ndcg_b
+
+    jumlah_query += 1
+
+    print("\nEvaluasi query:", query_tes)
+    print("Cosine | P@3:", p_c, "| RR:", rr_c, "| nDCG@3:", ndcg_c)
+    print("BM25   | P@3:", p_b, "| RR:", rr_b, "| nDCG@3:", ndcg_b)
+
+print("\n==============================================")
+print("RATA-RATA SELURUH QUERY")
+print("==============================================")
+
+rata_p_cosine = total_p_cosine / jumlah_query
+rata_rr_cosine = total_rr_cosine / jumlah_query
+rata_ndcg_cosine = total_ndcg_cosine / jumlah_query
+
+rata_p_bm25 = total_p_bm25 / jumlah_query
+rata_rr_bm25 = total_rr_bm25 / jumlah_query
+rata_ndcg_bm25 = total_ndcg_bm25 / jumlah_query
+
+print("COSINE SIMILARITY")
+print("Rata-rata P@3  :", rata_p_cosine)
+print("Rata-rata MRR  :", rata_rr_cosine)
+print("Rata-rata nDCG@3:", rata_ndcg_cosine)
+
+print("\nBM25")
+print("Rata-rata P@3  :", rata_p_bm25)
+print("Rata-rata MRR  :", rata_rr_bm25)
+print("Rata-rata nDCG@3:", rata_ndcg_bm25)
+
+print("\nKESIMPULAN BERDASARKAN RATA-RATA METRIK")
+
+if rata_p_cosine > rata_p_bm25:
+    print("P@3 lebih tinggi: Cosine Similarity")
+elif rata_p_bm25 > rata_p_cosine:
+    print("P@3 lebih tinggi: BM25")
+else:
+    print("P@3 kedua metode sama")
+
+if rata_rr_cosine > rata_rr_bm25:
+    print("MRR lebih tinggi: Cosine Similarity")
+elif rata_rr_bm25 > rata_rr_cosine:
+    print("MRR lebih tinggi: BM25")
+else:
+    print("MRR kedua metode sama")
+
+if rata_ndcg_cosine > rata_ndcg_bm25:
+    print("nDCG@3 lebih tinggi: Cosine Similarity")
+elif rata_ndcg_bm25 > rata_ndcg_cosine:
+    print("nDCG@3 lebih tinggi: BM25")
+else:
+    print("nDCG@3 kedua metode sama")
+
+
